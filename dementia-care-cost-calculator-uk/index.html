@@ -36,7 +36,7 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "How much does dementia care cost per week in the UK in 2026?", "acceptedAnswer": { "@type": "Answer", "text": "UK 2026 averages: residential dementia care £1,375/week (Lottie 2026), nursing dementia care £1,585/week. Specialist EMI (Elderly Mentally Infirm) units typically cost £1,500-£1,700+/week. London is around 17% higher and the South East around 10% higher; northern regions and Wales are 10-15% lower. Live-in dementia care at home runs £1,400-£1,800/week depending on complexity." } },
+    { "@type": "Question", "name": "How much does dementia care cost per week in the UK in 2026?", "acceptedAnswer": { "@type": "Answer", "text": "UK 2026 averages: residential dementia care £1,375/week (Lottie 2026), nursing dementia care £1,585/week. Specialist EMI (Elderly Mentally Infirm) units typically cost £1,500-£1,700+/week. London is around 17% higher, and the South East and Scotland around 10% higher; the North of England and Wales are around 9-16% lower. Live-in dementia care at home runs £1,400-£1,800/week depending on complexity." } },
     { "@type": "Question", "name": "Do people with dementia have to pay care home fees?", "acceptedAnswer": { "@type": "Answer", "text": "Usually yes, unless they qualify for NHS Continuing Healthcare (CHC). Dementia is treated as a social care need by default, so the standard means test applies — capital above £23,250 (England) means self-funding. Many families are surprised by this because they assume Alzheimer's or vascular dementia, being medical conditions, would be NHS-funded. They're not, automatically. CHC is the route to full NHS funding for dementia, but it requires demonstrating that needs are 'primarily about health' under the National Framework." } },
     { "@type": "Question", "name": "Can I get NHS Continuing Healthcare for dementia?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, in many cases — particularly for advanced or behaviourally complex dementia. The Decision Support Tool's 12 care domains include cognition, behaviour, communication, and psychological needs, all of which often score highly in dementia. CHC is more accessible for people with severe behavioural distress, unpredictability, or complex co-morbidity. Use our NHS CHC Eligibility Checker for a 10-question screening." } },
     { "@type": "Question", "name": "What's the difference between EMI and dementia care?", "acceptedAnswer": { "@type": "Answer", "text": "EMI (Elderly Mentally Infirm) is a CQC-registered nursing dementia ward designed for advanced cases where behavioural challenges can't be safely managed in an open setting. It's a subset of dementia nursing, with secure environments, lower staff-to-resident ratios, and specialist behavioural management. Dementia care more broadly covers homes registered for dementia residents — including residential dementia (no nursing) and nursing dementia. EMI is typically £100-£300/week more than the same home's standard nursing dementia floor." } },
@@ -105,10 +105,17 @@
   <div class="field">
     <label for="region">Region</label>
     <select id="region">
+      <option value="average" selected>UK average (use for Northern Ireland)</option>
       <option value="london">London</option>
       <option value="southeast">South East</option>
-      <option value="average" selected>Rest of UK average</option>
-      <option value="north">North of England</option>
+      <option value="southwest">South West</option>
+      <option value="east">East of England</option>
+      <option value="westmidlands">West Midlands</option>
+      <option value="eastmidlands">East Midlands</option>
+      <option value="yorkshire">Yorkshire and the Humber</option>
+      <option value="northwest">North West</option>
+      <option value="northeast">North East</option>
+      <option value="scotlandregion">Scotland</option>
       <option value="walesregion">Wales</option>
     </select>
   </div>
@@ -208,7 +215,7 @@
   <p>The estimate is built from the 2026 UK average dementia care fees plus regional and care-type adjustments:</p>
   <ol>
     <li><strong>Base weekly cost</strong> by care type — drawn from <a class="body-cite" href="https://lottie.org/fees-funding/dementia-care-home-costs/" target="_blank" rel="noopener">Lottie 2026 dementia care data</a> (residential £1,375; nursing £1,585) and EMI premium estimates from <a class="body-cite" href="https://lottie.org/care-guides/what-is-an-emi-unit-in-a-care-home/" target="_blank" rel="noopener">Lottie's EMI unit guide</a>. Live-in dementia care uses the lower bound of UK live-in providers' published rates.</li>
-    <li><strong>Regional multiplier.</strong> London ×1.17, South East ×1.10, North of England ×0.85, Wales ×0.85, rest of UK ×1.00 — reflecting <a class="body-cite" href="https://lottie.org/care-index/care-home/2026-q3/" target="_blank" rel="noopener">Lottie's 2026 regional spread</a>.</li>
+    <li><strong>Regional multiplier.</strong> Each region's Q3 2026 average residential fee divided by the national average (£1,431): London ×1.17, South East ×1.10, South West ×1.01, East of England ×1.01, West Midlands ×0.92, East Midlands ×0.87, Yorkshire and the Humber ×0.91, North West ×0.89, North East ×0.84, Scotland ×1.10, Wales ×0.91. Northern Ireland is not covered by the data, so it uses the UK average (×1.00) — reflecting <a class="body-cite" href="https://lottie.org/care-index/care-home/2026-q3/" target="_blank" rel="noopener">Lottie's 2026 regional spread</a>.</li>
     <li><strong>FNC offset</strong> (£267.68/week, 2026/27 standard rate) is built into the nursing and EMI base figures — both are net of the FNC contribution, since the vast majority of nursing/EMI residents qualify.</li>
     <li><strong>Means-test rule</strong> per nation. England and NI use £14,250 / £23,250; Wales £50,000; Scotland £22,750 / £36,750. Tariff income £1/week per £250 above the lower limit.</li>
     <li><strong>Property treatment.</strong> For permanent residential / nursing / EMI placements, the home is counted unless a qualifying relative still lives there. For live-in dementia care at home, the property is not counted.</li>
@@ -243,7 +250,7 @@
 <h2>Frequently asked questions</h2>
 
 <details><summary>How much does dementia care cost per week in the UK in 2026?</summary>
-<p>UK 2026 averages: residential dementia care £1,375/week, nursing dementia care £1,585/week. Specialist EMI units typically cost £1,500–£1,700+/week. London is around 17% higher and the South East around 10% higher; northern regions and Wales are 10–15% lower. Live-in dementia care at home runs £1,400–£1,800/week depending on complexity.</p></details>
+<p>UK 2026 averages: residential dementia care £1,375/week, nursing dementia care £1,585/week. Specialist EMI units typically cost £1,500–£1,700+/week. London is around 17% higher, and the South East and Scotland around 10% higher; the North of England and Wales are around 9–16% lower. Live-in dementia care at home runs £1,400–£1,800/week depending on complexity.</p></details>
 
 <details><summary>Do people with dementia have to pay care home fees?</summary>
 <p>Usually yes, unless they qualify for NHS Continuing Healthcare (CHC). Dementia is treated as a social care need by default, so the standard means test applies — capital above £23,250 (England) means self-funding. Many families are surprised by this because they assume Alzheimer's or vascular dementia, being medical conditions, would be NHS-funded. They're not, automatically. CHC is the route to full NHS funding for dementia, but it requires demonstrating that needs are 'primarily about health' under the National Framework.</p></details>
@@ -337,11 +344,18 @@ const BASE_COSTS = {
   'livein':      1500
 };
 const REGION_MULT = {
-  'london':      1.17,
-  'southeast':   1.10,
-  'average':     1.00,
-  'north':       0.85,
-  'walesregion': 0.85
+  'average':        1.00,
+  'london':         1.17,
+  'southeast':      1.10,
+  'southwest':      1.01,
+  'east':           1.01,
+  'westmidlands':   0.92,
+  'eastmidlands':   0.87,
+  'yorkshire':      0.91,
+  'northwest':      0.89,
+  'northeast':      0.84,
+  'scotlandregion': 1.10,
+  'walesregion':    0.91
 };
 const THRESHOLDS = {
   'england':  { lower: 14250, upper: 23250 },
