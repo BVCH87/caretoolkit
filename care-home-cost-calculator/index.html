@@ -212,7 +212,7 @@
 
 <h3>Different rules across the UK</h3>
 <p><strong>Wales</strong> has a single, more generous threshold of <a class="body-cite" href="https://www.gov.wales/charging-social-care" target="_blank" rel="noopener">£50,000</a>.<br>
-<strong>Scotland</strong> provides <a class="body-cite" href="https://www.careinfoscotland.scot/topics/care-homes/paying-care-home-fees/capital-limits/" target="_blank" rel="noopener">free personal care</a>; means-test thresholds for 2026/27 are £22,750 (lower) and £35,750 (upper).<br>
+<strong>Scotland</strong> provides <a class="body-cite" href="https://www.careinfoscotland.scot/topics/care-homes/paying-care-home-fees/capital-limits/" target="_blank" rel="noopener">free personal care</a>; means-test thresholds for 2026/27 are £22,750 (lower) and £36,750 (upper).<br>
 <strong>Northern Ireland</strong> uses the same <a class="body-cite" href="https://www.nidirect.gov.uk/articles/your-home-assets-and-residential-care-or-nursing-home-fees" target="_blank" rel="noopener">£14,250 / £23,250 thresholds</a> as England.</p>
 
 <h3>NHS Continuing Healthcare and NHS-funded Nursing Care</h3>
@@ -225,7 +225,7 @@
   <ol>
     <li><strong>Base weekly cost</strong> by care type — UK national averages from Lottie's 2026 fee data and the carehome.co.uk Caring Britain 2026 report. Residential £1,300, nursing £1,500, dementia residential £1,400, dementia nursing £1,600.</li>
     <li><strong>Regional multiplier</strong> applied — London ×1.20, South East ×1.15, North of England ×0.85, Wales ×0.85, rest of UK ×1.00. These reflect the regional fee spread observed in Lottie's 2026 data (£1,095 in NE England up to £1,456 in London for residential).</li>
-    <li><strong>Means-test rule</strong> applied per nation. England and NI use the £14,250 / £23,250 thresholds; Wales the single £50,000 threshold; Scotland the £22,750 / £35,750 thresholds plus the free personal care contribution.</li>
+    <li><strong>Means-test rule</strong> applied per nation. England and NI use the £14,250 / £23,250 thresholds; Wales the single £50,000 threshold; Scotland the £22,750 / £36,750 thresholds plus the free personal care contribution.</li>
     <li><strong>Tariff income</strong> calculated for the middle band (England/NI/Scotland): £1 per week per £250 of capital above the lower limit.</li>
     <li><strong>Income contribution</strong> assumed to be approximately £100/week from State Pension and other income (after the Personal Expenses Allowance) — actual figure depends on each individual's pension and other income.</li>
   </ol>
@@ -316,7 +316,7 @@
   </ul>
 </aside>
 
-<p class="last-updated">Last updated: May 2026. Sources: <a class="body-cite" href="https://www.gov.uk/government/publications/social-care-charging-for-local-authorities-2026-to-2027/social-care-charging-for-care-and-support-2026-to-2027-local-authority-circular" target="_blank" rel="noopener">DHSC social care charging circular 2026/27</a>; <a class="body-cite" href="https://lottie.org/fees-funding/care-home-costs/" target="_blank" rel="noopener">Lottie 2026 care home cost data</a>; <a class="body-cite" href="https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027" target="_blank" rel="noopener">DWP benefit and pension rates 2026/27</a>.</p>
+<p class="last-updated">Last updated: December 2026. Sources: <a class="body-cite" href="https://www.gov.uk/government/publications/social-care-charging-for-local-authorities-2026-to-2027/social-care-charging-for-care-and-support-2026-to-2027-local-authority-circular" target="_blank" rel="noopener">DHSC social care charging circular 2026/27</a>; <a class="body-cite" href="https://lottie.org/fees-funding/care-home-costs/" target="_blank" rel="noopener">Lottie 2026 care home cost data</a>; <a class="body-cite" href="https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027" target="_blank" rel="noopener">DWP benefit and pension rates 2026/27</a>.</p>
 
 </main>
 
@@ -374,7 +374,7 @@ const THRESHOLDS = {
   'england':  { lower: 14250, upper: 23250 },
   'ni':       { lower: 14250, upper: 23250 },
   'wales':    { lower: 50000, upper: 50000 },
-  'scotland': { lower: 22750, upper: 35750 }
+  'scotland': { lower: 22750, upper: 36750 }
 };
 const fmt = (n) => '£' + Math.round(n).toLocaleString('en-GB');
 

@@ -194,7 +194,7 @@
 <p>If your parent's overall needs are <strong>primarily about health</strong> rather than social care, the NHS may pay the full weekly fee under <strong>NHS Continuing Healthcare</strong> — not just the nursing element. CHC is non-means-tested and applies in any setting (home, nursing home, residential). It's set out in the <a class="body-cite" href="https://www.gov.uk/government/publications/national-framework-for-nhs-continuing-healthcare-and-nhs-funded-nursing-care" target="_blank" rel="noopener">National Framework</a> (2022 revision). Eligibility is harder to win than FNC, but worth requesting if needs are complex. Use our <a href="/nhs-chc-eligibility-quiz/">NHS CHC Eligibility Checker</a> to find out whether to ask for an assessment.</p>
 
 <h3>Different rules across the UK</h3>
-<p><strong>Wales</strong> uses a single £50,000 threshold (more generous). <strong>Scotland</strong> provides free personal care plus a separate nursing payment, with means-test thresholds of £22,750 / £35,750. <strong>Northern Ireland</strong> uses the same £14,250 / £23,250 thresholds as England. Use our <a href="/care-home-cost-calculator/">main UK Care Home Cost Calculator</a> for nation-by-nation comparison.</p>
+<p><strong>Wales</strong> uses a single £50,000 threshold (more generous). <strong>Scotland</strong> provides free personal care plus a separate nursing payment, with means-test thresholds of £22,750 / £36,750. <strong>Northern Ireland</strong> uses the same £14,250 / £23,250 thresholds as England. Use our <a href="/care-home-cost-calculator/">main UK Care Home Cost Calculator</a> for nation-by-nation comparison.</p>
 
 <h2>How this calculator works (methodology)</h2>
 <div class="methodology">
@@ -203,7 +203,7 @@
     <li><strong>Base weekly cost</strong> £1,512 UK average — drawn from <a class="body-cite" href="https://lottie.org/fees-funding/care-home-costs/" target="_blank" rel="noopener">Lottie 2026 care-home data</a> and <a class="body-cite" href="https://www.carehome.co.uk/advice/care-home-fees-and-costs-how-much-do-you-pay" target="_blank" rel="noopener">carehome.co.uk's 2026 advice page</a> (£1,519). LaingBuisson's separately-published self-funder vs council averages confirm a c.20% private uplift.</li>
     <li><strong>Regional multiplier</strong> — London ×1.20, South East ×1.15, North of England ×0.85, Wales ×0.85, rest of UK ×1.00. London nursing fees routinely exceed £1,800/wk in central locations.</li>
     <li><strong>FNC offset.</strong> If standard FNC is selected (the default for most residents), £267.68/week is deducted from the gross fee. Higher-rate FNC (legacy 2007 cohort) deducts £368.24/week.</li>
-    <li><strong>Means test</strong> by nation (England/NI £14,250/£23,250; Wales £50,000; Scotland £22,750/£35,750), with tariff income £1/wk per £250 above the lower limit. Income contribution assumed at ~£100/week for illustration.</li>
+    <li><strong>Means test</strong> by nation (England/NI £14,250/£23,250; Wales £50,000; Scotland £22,750/£36,750), with tariff income £1/wk per £250 above the lower limit. Income contribution assumed at ~£100/week for illustration.</li>
   </ol>
   <p>The result is a reasonable middle estimate. Individual home fees vary by ±20% within a region, so use this as a planning baseline rather than a quote.</p>
 </div>
@@ -281,7 +281,7 @@
   </ul>
 </aside>
 
-<p class="last-updated">Last updated: May 2026. Sources: <a class="body-cite" href="https://www.gov.uk/government/news/better-community-care-thanks-to-nursing-funding-boost" target="_blank" rel="noopener">FNC 2026/27 announcement (gov.uk)</a>; <a class="body-cite" href="https://lottie.org/fees-funding/care-home-costs/" target="_blank" rel="noopener">Lottie 2026 care home cost data</a>; <a class="body-cite" href="https://www.carehome.co.uk/advice/care-home-fees-and-costs-how-much-do-you-pay" target="_blank" rel="noopener">carehome.co.uk Caring Britain 2026</a>; <a class="body-cite" href="https://www.gov.uk/government/publications/social-care-charging-for-local-authorities-2026-to-2027/social-care-charging-for-care-and-support-2026-to-2027-local-authority-circular" target="_blank" rel="noopener">DHSC 2026/27 charging circular</a>.</p>
+<p class="last-updated">Last updated: December 2026. Sources: <a class="body-cite" href="https://www.gov.uk/government/news/better-community-care-thanks-to-nursing-funding-boost" target="_blank" rel="noopener">FNC 2026/27 announcement (gov.uk)</a>; <a class="body-cite" href="https://lottie.org/fees-funding/care-home-costs/" target="_blank" rel="noopener">Lottie 2026 care home cost data</a>; <a class="body-cite" href="https://www.carehome.co.uk/advice/care-home-fees-and-costs-how-much-do-you-pay" target="_blank" rel="noopener">carehome.co.uk Caring Britain 2026</a>; <a class="body-cite" href="https://www.gov.uk/government/publications/social-care-charging-for-local-authorities-2026-to-2027/social-care-charging-for-care-and-support-2026-to-2027-local-authority-circular" target="_blank" rel="noopener">DHSC 2026/27 charging circular</a>.</p>
 
 </main>
 
@@ -339,7 +339,7 @@ const THRESHOLDS = {
   'england':  { lower: 14250, upper: 23250 },
   'ni':       { lower: 14250, upper: 23250 },
   'wales':    { lower: 50000, upper: 50000 },
-  'scotland': { lower: 22750, upper: 35750 }
+  'scotland': { lower: 22750, upper: 36750 }
 };
 const fmt = (n) => '£' + Math.round(n).toLocaleString('en-GB');
 

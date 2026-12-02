@@ -198,7 +198,7 @@
     <li><strong>Hourly rate baseline.</strong> £32/hour UK average, drawn from <a class="body-cite" href="https://lottie.org/home-care-services-guides/care-at-home-costs/" target="_blank" rel="noopener">Lottie 2026 home-care data</a>, <a class="body-cite" href="https://www.homecare.co.uk/advice/paying-for-care-at-home" target="_blank" rel="noopener">homecare.co.uk's 2026 advice page</a>, and the Homecare Association's £34.42 minimum sustainable price.</li>
     <li><strong>Regional multiplier.</strong> London ×1.20, South East ×1.15, North of England ×0.85, Wales ×0.85, rest of UK ×1.00 — reflecting the regional spread observed in industry data.</li>
     <li><strong>Short-visit uplift.</strong> The preset patterns assume 30-minute visits, which carry a 20% per-hour premium because travel time becomes a larger share of carer time. Custom-hours mode does not apply this uplift (assumed to be longer visits).</li>
-    <li><strong>Means-test calculation</strong> per nation: England/NI £14,250/£23,250; Wales single £50,000; Scotland £22,750/£35,750. Tariff income £1/week per £250 of capital above the lower limit. Income contribution assumed at ~£100/week (after Personal Expenses Allowance) for illustration.</li>
+    <li><strong>Means-test calculation</strong> per nation: England/NI £14,250/£23,250; Wales single £50,000; Scotland £22,750/£36,750. Tariff income £1/week per £250 of capital above the lower limit. Income contribution assumed at ~£100/week (after Personal Expenses Allowance) for illustration.</li>
   </ol>
   <p>The result is a reasonable middle estimate. Actual quotes vary by ±15% depending on provider, time of day, and whether the visits are weekday or weekend. For a binding figure, request a Care Act needs assessment from your local authority.</p>
 </div>
@@ -271,7 +271,7 @@
   </ul>
 </aside>
 
-<p class="last-updated">Last updated: May 2026. Sources: <a class="body-cite" href="https://www.homecareassociation.org.uk/resource/minimum-price-for-homecare-2026-2027.html" target="_blank" rel="noopener">Homecare Association Minimum Price 2026/27</a>; <a class="body-cite" href="https://lottie.org/home-care-services-guides/care-at-home-costs/" target="_blank" rel="noopener">Lottie 2026 home-care data</a>; <a class="body-cite" href="https://www.gov.uk/government/publications/social-care-charging-for-local-authorities-2026-to-2027/social-care-charging-for-care-and-support-2026-to-2027-local-authority-circular" target="_blank" rel="noopener">DHSC 2026/27 charging circular</a>; <a class="body-cite" href="https://www.ageuk.org.uk/siteassets/documents/factsheets/fs46_paying_for_care_and_support_at_home_fcs.pdf" target="_blank" rel="noopener">Age UK Factsheet 46</a>.</p>
+<p class="last-updated">Last updated: December 2026. Sources: <a class="body-cite" href="https://www.homecareassociation.org.uk/resource/minimum-price-for-homecare-2026-2027.html" target="_blank" rel="noopener">Homecare Association Minimum Price 2026/27</a>; <a class="body-cite" href="https://lottie.org/home-care-services-guides/care-at-home-costs/" target="_blank" rel="noopener">Lottie 2026 home-care data</a>; <a class="body-cite" href="https://www.gov.uk/government/publications/social-care-charging-for-local-authorities-2026-to-2027/social-care-charging-for-care-and-support-2026-to-2027-local-authority-circular" target="_blank" rel="noopener">DHSC 2026/27 charging circular</a>; <a class="body-cite" href="https://www.ageuk.org.uk/siteassets/documents/factsheets/fs46_paying_for_care_and_support_at_home_fcs.pdf" target="_blank" rel="noopener">Age UK Factsheet 46</a>.</p>
 
 </main>
 
@@ -335,7 +335,7 @@ const THRESHOLDS = {
   'england':  { lower: 14250, upper: 23250 },
   'ni':       { lower: 14250, upper: 23250 },
   'wales':    { lower: 50000, upper: 50000 },
-  'scotland': { lower: 22750, upper: 35750 }
+  'scotland': { lower: 22750, upper: 36750 }
 };
 const fmt = (n) => '£' + Math.round(n).toLocaleString('en-GB');
 
